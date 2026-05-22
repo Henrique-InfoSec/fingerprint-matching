@@ -64,6 +64,13 @@ Clone o repositório:
 
 ```bash
 git clone https://github.com/Henrique-InfoSec/fingerprint-matching.git
+```
+
+Entre na pasta do projeto:
+
+```bash
+cd fingerprint-matching
+```
 
 Instale as dependências:
 
